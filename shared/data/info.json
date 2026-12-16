@@ -1,0 +1,185 @@
+{
+  "longitude": 74.31405409999999,
+  "input_id": "14677bb3-7352-43a1-99d9-ee6390640372",
+  "link": "https://www.google.com/maps/place/MJF+House+of+Advocates/data=!4m7!3m6!1s0x39191b2b670d3e81:0xe1f0e3624f6f530f!8m2!3d31.56225!4d74.3140541!16s%2Fg%2F11lt0nvmpm!19sChIJgT4NZysbGTkRD1NvT2Lj8OE?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "16280762664323339023",
+  "title": "MJF House of Advocates",
+  "categories": [
+    "Association / Organization"
+  ],
+  "category": "Association / Organization",
+  "address": "7a Turner Rd, Mozang Chungi, Lahore, 54000, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "9 AM–5 PM"
+    ],
+    "Monday": [
+      "9 AM–5 PM"
+    ],
+    "Saturday": [
+      "9 AM–5 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "9 AM–5 PM"
+    ],
+    "Tuesday": [
+      "9 AM–5 PM"
+    ],
+    "Wednesday": [
+      "9 AM–5 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 321 9416320",
+  "plus_code": "H867+WJ Lahore, Pakistan",
+  "review_count": 24,
+  "review_rating": 4.9,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 1,
+    "5": 22
+  },
+  "latitude": 31.56225,
+  "longtitude": 74.31405409999999,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x39191b2b670d3e81:0xe1f0e3624f6f530f",
+  "street_view_url": "",
+  "place_id": "ChIJgT4NZysbGTkRD1NvT2Lj8OE",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "",
+    "name": "MJF House of Advocates (Owner)",
+    "link": ""
+  },
+  "complete_address": {
+    "borough": "Mozang Chungi",
+    "street": "7a Turner Rd",
+    "city": "Lahore",
+    "postal_code": "54000",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Nadia Afnan",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjUjYIq6TBveylmRMKpeqTE_toNPVBJhkHRVOZLPhkSLUm-VJZas=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I reached out for a free consultation regarding a sensitive custody matter, and I'm genuinely grateful for the time and care taken to walk me through my options. The advocate was patient, thorough, and explained the relevant law (Guardians and Wards Act) in a way that was easy to understand. Rather than making unrealistic promises, they gave me an honest, strategic assessment, weighing what's achievable versus what would need more evidence, which I really appreciated.\nThey also answered several follow-up questions with clear, practical guidance on next steps, including how to access old case files and what documentation to gather. It's clear they take a thoughtful, welfare-centered approach rather than a one-size-fits-all strategy. Highly recommend for anyone needing honest, knowledgeable family law advice.",
+      "Images": null,
+      "When": "3 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21nM1FWVk5ZVFoxTVhNNVJuaHNOVGhaU0dSTmQyYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/114670591886650148192/reviews?hl=en-US",
+      "posted_at_unix_micros": 1786600386181351,
+      "updated_at_unix_micros": 1786600386181351,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I reached out for a free consultation regarding a sensitive custody matter, and I'm genuinely grateful for the time and care taken to walk me through my options. The advocate was patient, thorough, and explained the relevant law (Guardians and Wards Act) in a way that was easy to understand. Rather than making unrealistic promises, they gave me an honest, strategic assessment, weighing what's achievable versus what would need more evidence, which I really appreciated.\nThey also answered several follow-up questions with clear, practical guidance on next steps, including how to access old case files and what documentation to gather. It's clear they take a thoughtful, welfare-centered approach rather than a one-size-fits-all strategy. Highly recommend for anyone needing honest, knowledgeable family law advice.",
+      "text_translated": "",
+      "published_at": "2026-08-13T05:53:06.181351Z"
+    },
+    {
+      "Name": "Shahzad Faisal",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjWpFNhjoqzAhgRMY_Y1wtiMLiteGp9U9Q4QD7zP_Nyh-PSwjw=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Faisal Iqbal took the time to listen to my concerns and answered all my questions with patience and clarity. He provided me with a comprehensive overview of my options and helped me make informed decisions every step of the way. I appreciated his transparency regarding fees and the legal process, which made me feel confident and reassured.",
+      "Images": null,
+      "When": "4 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21zNU5qbEZVVFZ3WDIxTVZFZGpiazVaWWsxMVZHYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/115995173917588473947/reviews?hl=en-US",
+      "posted_at_unix_micros": 1784983390166176,
+      "updated_at_unix_micros": 1784983390166176,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Faisal Iqbal took the time to listen to my concerns and answered all my questions with patience and clarity. He provided me with a comprehensive overview of my options and helped me make informed decisions every step of the way. I appreciated his transparency regarding fees and the legal process, which made me feel confident and reassured.",
+      "text_translated": "",
+      "published_at": "2026-07-25T12:43:10.166176Z"
+    },
+    {
+      "Name": "raza gillani",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXKkO8NQnT10zfz45l3Wp8gGzi08sGpBc9Ivup11YNpkiVbB75z=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I had a property-related issue and was struggling to find the right way forward. MJF provided me with very valuable guidance and helped me understand the situation clearly. Their professionalism, knowledge, and guidance were truly outstanding. I highly recommend MJF for anyone looking for reliable property-related even on any other advice.",
+      "Images": null,
+      "When": "3 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21ZdFprODNNRVJMTjIxRkxYVlhkMDl1YldSNmJIYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/103841378249604560948/reviews?hl=en-US",
+      "posted_at_unix_micros": 1786563486624771,
+      "updated_at_unix_micros": 1786564352127261,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I had a property-related issue and was struggling to find the right way forward. MJF provided me with very valuable guidance and helped me understand the situation clearly. Their professionalism, knowledge, and guidance were truly outstanding. I highly recommend MJF for anyone looking for reliable property-related even on any other advice.",
+      "text_translated": "",
+      "published_at": "2026-08-12T19:38:06.624771Z"
+    },
+    {
+      "Name": "Asad Ali",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXuCFqFo2t2iJ-f0dB-0Fju7I9d8ybQWg4uUPR6Awv1l_smJqQ=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Very professional and knowledgeable. He guided me exceptionally well regarding legal matters and provided clear and valuable advice. Really appreciate his support and guidance. Highly recommended!",
+      "Images": null,
+      "When": "a month ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21odlIyWmtaVlpOZVdGTE9FYzVSRk5TT0ZSTFduYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/113021099906022447657/reviews?hl=en-US",
+      "posted_at_unix_micros": 1793454172034488,
+      "updated_at_unix_micros": 1793454172034488,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Very professional and knowledgeable. He guided me exceptionally well regarding legal matters and provided clear and valuable advice. Really appreciate his support and guidance. Highly recommended!",
+      "text_translated": "",
+      "published_at": "2026-10-31T13:42:52.034488Z"
+    },
+    {
+      "Name": "Sharaz Abdullah",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLy_uJiZIZlQVf8JqW_2UpoW5aR-AMwP7EDZ4eu2kf9XeTMFg=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "MJF law provided professional, practical and timely legal assistance throughout the matter. Their advice was clear and tailored to the specific issues involved. I highly recommend MJF Law for anyone seeking reliable and effective legal services.",
+      "Images": null,
+      "When": "5 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s4NVpuUTVTM0ZtZVMwNFQycHhSVVk1ZEZaNWJuYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/109554756867170894731/reviews?hl=en-US",
+      "posted_at_unix_micros": 1781269631483461,
+      "updated_at_unix_micros": 1781269631483461,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "MJF law provided professional, practical and timely legal assistance throughout the matter. Their advice was clear and tailored to the specific issues involved. I highly recommend MJF Law for anyone seeking reliable and effective legal services.",
+      "text_translated": "",
+      "published_at": "2026-06-12T13:07:11.483461Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
